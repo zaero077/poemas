@@ -5018,6 +5018,61 @@ se miró a sí mismo
 y por un momento
 olvidó
 que era eterno.`
+  },
+
+
+  {
+    title: "La primera vez",
+    text: `Tengo una nostalgia que parece conocer
+una historia de la que solamente me dejaron el desenlace.
+
+Hay una habitación en mi memoria
+que nunca consigo imaginar vacía.
+A veces la luz de la tarde
+parece llegar desde otro año.
+
+Encuentro mi propia infancia
+en fotografías que no sé mirar.
+Hay algo en esos días
+que parece haber sucedido
+mucho antes de que yo pudiera recordarlo.
+
+Quizás algunas esperanzas
+sean recuerdos que olvidaron de dónde vienen.
+
+A veces imagino cómo sería conocerte.
+Hay algo familiar en esa idea,
+una especie de tristeza anticipada,
+como si hasta la felicidad
+pudiera echar de menos lo que todavía no encuentra.
+
+Hay una tarde que sigue intacta
+en algún lugar al que ya no llego.
+Allí todavía somos dos
+y ninguno sabe
+que un día uno tendrá que continuar por ambos.
+
+A veces siento que estoy inventando una primera vez
+para no tener que recordar una última.
+
+Pero tu nombre sigue existiendo
+en algún lugar donde el tiempo
+no admite segundas oportunidades.
+
+Dos fechas lo separan del resto del mundo.
+Entre ellas hubo una vida.
+Una vida en la que estuve,
+aunque ahora no consiga encontrarme.
+
+Hay vidas que terminan en un instante
+y otras que tardan años en enterarse.
+
+La habitación sigue ahí.
+La luz también.
+
+Quizás nunca estuve esperando que llegaras.
+Quizás era yo quien todavía no había vuelto
+de aquella última vez.`
   }
 ]; // end errantExtras
 
