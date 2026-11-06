@@ -1271,7 +1271,7 @@ No sé qué significa
 He intentado eliminarlo.
 No lo hice.
 
-` // NOTE: poem 13 is long; in your local copy ensure the full content from your original file is pasted here exactly (it continues in the original text).
+` 
   },
  {
     title: "Poema número 14",
@@ -2021,108 +2021,8 @@ que deberían haber detenido el mundo.
 Ninguna consiguió detener un segundo.
 Quizá no podía entenderlo
 porque era un reloj.
-Quizá porque nuncaDuermes.
-De espaldas.
-La sábana se ha enredado
-en una de tus piernas
-y un mechón de pelo
-te cruza la boca.
-Lo aparto.
-Sigues dormida.
-A veces pienso
-que mientras duermes
-eres la persona que menos conozco.
-Puedes estar ahora mismo
-en una casa que nunca vi,
-hablando con alguien
-cuyo rostro no existe,
-mirando un mar
-que no está en ningún mapa.
-Yo también me voy.
-Anoche soñé
-que el cielo estaba
-debajo del suelo
-y que había que levantar la tierra
-para poder mirar las estrellas.
-No estabas.
-Sin embargo,
-al despertarme
-tenía tu mano cerrada entre las mías.
-No recuerdo
-cuándo ocurrió.
-Tal vez mientras yo corría
-por aquella ciudad imposible.
-Tal vez mientras tú
-cruzabas algún lugar
-que nunca conoceré.
-A las tres y diecisiete
-te alejaste.
-A las tres y veintidós
-volviste.
-No abriste los ojos.
-Yo tampoco.
-La distancia apareció
-y después dejó de existir
-sin que ninguno de los dos
-estuviera despierto
-para verlo.
-Hay noches
-en que no sé dónde estás.
-Solo sé
-que estás aquí.
-Tu respiración cambia.
-El cuarto cambia con ella.
-Una vez,
-mientras dormías,
-dijiste mi nombre.
-Lo dijiste como si
-yo estuviera lejos.
-Estaba a menos de un metro.
-No te desperté.
-Me quedé escuchando
-cómo volvías
-a un lugar
-donde yo no podía entrar.
-Después te acercaste.
-Tu frente encontró mi hombro.
-Y por unos minutos
-la noche tuvo tu respiración
-y la mía
-en el mismo sitio.
-No recuerdo
-qué soñé después.
-Tú tampoco recordarás
-esto.
-Quizá mañana
-solo quede una pequeña marca
-en la almohada,
-un pelo sobre mi pecho,
-la sábana torcida
-hacia un lado.
-Nada que pueda contarse.
-Nada que pueda fotografiarse.
-Pero durante la noche
-ocurrió algo
-que ninguno de los dos
-estuvo despierto
-para presenciar.
-Sale el sol.
-La habitación recupera
-sus cosas.
-La ventana.
-La silla.
-El vaso de agua.
-Tu cara.
-Abres los ojos
-y durante unos segundos
-todavía estás lejos.
-Después me miras.
-Y antes de decir nada
-te acercas.
-Como si hubieras pasado
-toda la noche
-volviendo.
-7 había esperado a nadie.
+Quizá porque nunca
+había esperado a nadie.
 Quizá porque nunca había querido
 que una hora durara un poco más.
 Quizá me faltaba conciencia.
