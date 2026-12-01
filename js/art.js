@@ -148,8 +148,13 @@ export function tree({season='primavera',flowers=[],newId=null,favorites=[],inte
   const label=interactive?'Cerezo personal, '+flowers.length+' flores descubiertas':'Cerezo en '+season.replace('otono','otoño');
   const fallen=Array.from({length:7},(_,i)=>`<path class="plate-air p${i}" style="--delay:-${i*1.8}s;--duration:${9+i}s" d="M${71+i*91} ${118+(i*37)%139}q5 0 6 4q-4 1 -6 -4Z"/>`).join('');
   return `<svg class="botanical-plate season-${Object.hasOwn(palettes,season)?season:'primavera'}${complete?' plate-complete':''}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460" role="${interactive?'group':'img'}" aria-labelledby="${id}title">
-    <title id="${id}title">${label}</title>${symbols(id,colors)}${landscape(id,season)}
+    <title id="${id}title">${label}</title>${symbols(id,colors)}${landscape(id,season)}${season==='quinta'?frost():''}
     <g class="plate-wood">${trunk}</g>${crown(id,season,flowers,newId,favorites,interactive)}${grain}
     <g class="plate-atmosphere" aria-hidden="true" fill="${outside&&!complete?'currentColor':colors[0]}">${fallen}</g>
     ${complete?'<g aria-hidden="true" class="plate-earth" fill="none" stroke="currentColor"><path d="M306 410q19 -7 49 -5t43 -1q-18 10 -49 10t-43 -4Z" stroke-width=".9"/><path d="M316 410q28 3 60 -3" stroke-width=".6"/></g>':''}</svg>`;
+}
+
+function frost(){
+  const snow=Array.from({length:24},(_,i)=>`<circle cx="${45+(i*79)%630}" cy="${32+(i*37)%305}" r="${1+i%3*.45}" style="animation-delay:-${i%8}s"/>`).join('');
+  return `<g aria-hidden="true" fill="#728289" class="winter-grains">${snow}</g><path aria-hidden="true" d="M44 382q73 -13 115 -8m17 -6q31 -6 66 -4m160 7q54 6 106 -4m17 -1q55 -8 116 -7" stroke="#a4b0ad" stroke-width="3" opacity=".7" fill="none"/>`;
 }

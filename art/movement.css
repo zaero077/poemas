@@ -82,3 +82,13 @@
 .reveal .inscription,.paper-garden:has(.paper-switch:last-of-type:checked) .inscription{animation:ink-letter 3.8s ease both}
 @keyframes ink-letter{0%,55%{opacity:0;transform:translateY(6px)}100%{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){.inscription{animation:none!important}}
+/* The final leaf pairs winter slate with the dark flesh of a cherry. */
+:root body:has(.hidden-page,.secret-reading:target){
+  --paper:#342d39;--sheet:#342d39;--ink:#ece2cc;--letter:#ece2cc;
+  --muted:#d1bcaf;--red:#e4b48c;--line:#816d72;background:var(--paper);color:var(--ink);
+}
+body .hidden-page, body .secret-reading:target{--sheet:#342d39;--letter:#ece2cc;color:var(--letter);border-top:2px solid #ae805f}
+body .hidden-page .eyebrow,body .secret-reading .eyebrow{color:#e4b48c!important}
+.winter-grains circle{animation:winter-dust 8s linear infinite}
+.plate-complete .winter-grains,.paper-garden:has(.paper-switch:last-of-type:checked) .winter-grains{opacity:0;transition:opacity 2s}
+@keyframes winter-dust{from{transform:translate(0,-10px);opacity:.2}45%{opacity:.8}to{transform:translate(9px,24px);opacity:.2}}
