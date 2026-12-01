@@ -1,0 +1,84 @@
+/* The paper edition is paginated even when the host disables scripting. */
+.paper-reader>.paper-page{display:none}
+.paper-reader>.paper-cover{display:block}
+.paper-reader:has(.paper-page:target,.paper-page :target)>.paper-cover{display:none}
+.paper-reader>.paper-page:target,.paper-reader>.paper-page:has(:target){display:block}
+.paper-reader:has(.secret-reading:target):not(:has(.paper-switch:last-of-type:checked))>.paper-cover{display:block}
+.paper-reader>.secret-reading:target{display:none}
+.paper-reader:has(.paper-switch:last-of-type:checked)>.secret-reading:target{display:block}
+.paper-reader .secret-index{display:none}
+.paper-reader:has(.paper-switch:last-of-type:checked) .secret-index{display:list-item}
+.paper-cover h1{font-size:clamp(48px,8vw,104px);max-width:13ch;line-height:.98}
+.paper-page,.edition,.reader,.garden{animation:enter-sheet .45s ease-out both}
+@keyframes enter-sheet{from{opacity:.25;transform:translateY(8px)}to{opacity:1;transform:none}}
+.moving-scene{position:relative;isolation:isolate;overflow:hidden;width:100%;background:var(--sheet);min-width:0}
+.moving-scene>.landscape{display:block;width:100%;height:100%;object-fit:cover}
+.air,.water-light{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.floating i{position:absolute;left:var(--x);top:0;width:var(--sz);height:var(--sz);animation:petal-wind var(--span) linear var(--phase) infinite}
+.floating svg{width:100%;height:100%;fill:#d78d9b;stroke:#976b76;stroke-width:.55}
+.floating.otono svg{fill:#c77c40;stroke:#754c31}
+.floating.otono i{animation-name:leaf-wind}
+.floating.invierno svg{fill:#f6f2e8;stroke:none}
+.floating.invierno i{animation-name:snowfall}
+@keyframes petal-wind{0%{top:-9%;transform:translateX(-15px) rotate(5deg)}40%{transform:translateX(24px) rotate(115deg)}100%{top:105%;transform:translateX(50px) rotate(250deg)}}
+@keyframes leaf-wind{0%{top:-12%;transform:translateX(20px) rotate(10deg)}33%{transform:translateX(-25px) rotate(-55deg)}70%{transform:translateX(15px) rotate(66deg)}100%{top:105%;transform:translateX(-14px) rotate(125deg)}}
+@keyframes snowfall{from{top:-6%;transform:translateX(0)}to{top:105%;transform:translateX(23px)}}
+.reed-bed{top:auto;height:55%}
+.reed-bed g{transform-box:fill-box;transform-origin:bottom;animation:reeds 4s ease-in-out var(--phase) infinite alternate}
+@keyframes reeds{from{transform:skewX(-5deg)}to{transform:skewX(8deg)}}
+.water-light{inset:59% auto auto 45%;width:14%;height:1px;background:#fff7d6;box-shadow:-13px 5px #f6e9af,9px 11px #fff2ce;animation:ripples 3s ease-in-out infinite alternate}
+@keyframes ripples{from{opacity:.28;transform:scaleX(.69)}to{opacity:.95;transform:scaleX(1.14)}}
+.chapter-spread{display:grid;grid-template-columns:1fr 1.15fr;align-items:stretch;margin:14px 0 32px}
+.chapter-letter{align-self:center;padding:24px}
+.chapter-letter h1,.chapter-letter h2{font-size:clamp(34px,5.3vw,82px);line-height:1.01;margin:10px 0}
+.chapter-spread .moving-scene{min-height:200px}
+.edition.primavera .chapter-letter{border-left:3px double #986574}
+.edition.primavera .contents,.paper-page.primavera .contents{max-width:42rem;margin:auto}
+.edition.verano .chapter-spread{grid-template-columns:1fr}
+.edition.verano .chapter-letter{padding-left:0}
+.edition.verano .moving-scene{height:clamp(160px,22vw,270px)}
+.edition.otono .chapter-spread{grid-template-columns:1.1fr .9fr}
+.edition.otono .moving-scene{grid-column:1;grid-row:1}
+.edition.otono .chapter-letter{grid-column:2;text-align:right}
+.edition.invierno .chapter-spread{display:block;position:relative;background:var(--sheet)}
+.edition.invierno .chapter-letter{position:relative;padding:28px 25px 0;color:#f5ebd5}
+.edition.invierno .moving-scene{height:clamp(175px,24vw,320px)}
+.reader .moving-scene,.paper-reading .moving-scene{max-height:155px;margin:20px 0}
+.reader .moving-scene img,.paper-reading .moving-scene img{max-height:155px;object-fit:cover}
+.paper-reading{padding:28px clamp(16px,5vw,58px);color:var(--letter);background:var(--sheet)}
+.paper-reading h1{margin:16px 0 24px}
+.paper-reading .pager{margin-bottom:24px}
+.chapter .contents a,.paper-reading .back,.paper-reading .pager a{color:inherit}
+.paper-reader .paper-page{margin-top:0}
+.paper-reader .paper-garden .last-page{margin:0}
+.garden figure,.paper-garden figure{position:relative}
+.root-study{width:90%;height:auto;display:block;margin:-7% auto 0;color:#765d50;overflow:visible}
+.soil{fill:#baa48d;opacity:.65}
+.hollow{fill:#675b53}.grave-rim,.etched-roots{stroke:currentColor;stroke-width:2}
+.etched-roots{stroke:#564941}
+.root-page{display:flex;flex-direction:column;align-items:center;gap:4px;width:max-content;text-align:center;margin:0 auto 20px;padding:8px 20px 12px}
+.root-page b{font:normal 32px Georgia}.root-page span{font:13px system-ui;letter-spacing:.04em}
+.reveal .root-study,.paper-garden:has(.paper-switch:last-of-type:checked) .root-study{animation:unearth 2.8s ease both}
+.reveal .etched-roots,.paper-garden:has(.paper-switch:last-of-type:checked) .etched-roots{stroke-dasharray:220;animation:etch 2.9s ease both}
+@keyframes unearth{0%,29%{opacity:0;clip-path:inset(0 0 100%)}100%{opacity:1;clip-path:inset(0)}}
+@keyframes etch{0%,38%{stroke-dashoffset:220}100%{stroke-dashoffset:0}}
+.paper-garden .root-ending{display:none}
+.paper-garden:has(.paper-switch:last-of-type:checked) .root-ending{display:block}
+.paper-garden:has(.paper-switch:last-of-type:checked) .root-page{animation:appear 3s both}
+.paper-garden:has(.paper-switch:last-of-type:checked) .plate-atmosphere{opacity:0;transition:opacity 1.2s}
+.paper-bloom use{transform-box:fill-box;transform-origin:center;animation:paper-bud .8s ease-out both}
+@keyframes paper-bud{from{opacity:.1;scale:.25}to{opacity:1;scale:1}}
+@media(max-width:680px){.chapter-spread,.edition.otono .chapter-spread{display:flex;flex-direction:column}.chapter-letter,.edition.otono .chapter-letter{text-align:left;padding:15px}.chapter-spread .moving-scene{min-height:135px}.paper-garden .root-page{min-height:54px}}
+@media(prefers-reduced-motion:reduce){.moving-scene *,.paper-page,.edition,.reader,.garden,.root-study,.root-study *, .root-page,.paper-bloom use{animation:none!important}.floating i{top:35%}}
+.paper-reader>.paper-default{display:block}
+.paper-reader:has(.paper-page:target,.paper-page :target)>.paper-default:not(:target):not(:has(:target)){display:none}
+.moving-scene>.plate-image{width:100%;height:100%;min-height:inherit;aspect-ratio:640/260;background-size:cover;background-position:center}
+.reader .moving-scene,.paper-reading .moving-scene{height:132px}
+@font-face{font-family:Dedicatoria;src:url("../fonts/dedicatoria.woff") format("woff");font-display:swap}
+.inscription{max-width:32rem;margin:4px auto 20px;text-align:center}
+.author-hand{font:normal clamp(33px,4.5vw,52px)/1.14 Dedicatoria,"Snell Roundhand",cursive;max-width:16em;margin:0 auto 8px;color:var(--ink)}
+.inscription .root-page{display:inline-flex;flex-direction:row;max-width:100%;align-items:center;gap:8px;min-height:46px;padding:5px 6px;border-bottom:1px solid currentColor}
+.inscription .root-page span{font:normal 17px/1.4 Georgia,serif;letter-spacing:normal}
+.reveal .inscription,.paper-garden:has(.paper-switch:last-of-type:checked) .inscription{animation:ink-letter 3.8s ease both}
+@keyframes ink-letter{0%,55%{opacity:0;transform:translateY(6px)}100%{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.inscription{animation:none!important}}

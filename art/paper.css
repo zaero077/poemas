@@ -1,0 +1,200 @@
+#draw-p14:not(:checked){display:block}
+#draw-p14:not(:checked) ~ .discovery label[for="draw-p14"]{display:inline-flex}
+#draw-p14:checked ~ figure .flower-p14,#draw-p14:checked ~ .recovered .found-p14{display:block}
+#draw-p14:checked ~ .discovery .current-p14{display:block}
+#draw-p06:checked ~ .discovery .current-p14{display:none}
+#draw-p14:checked ~ #draw-p06:not(:checked){display:block}
+#draw-p14:checked ~ #draw-p06:not(:checked) ~ .discovery label[for="draw-p06"]{display:inline-flex}
+#draw-p06:checked ~ figure .flower-p06,#draw-p06:checked ~ .recovered .found-p06{display:block}
+#draw-p06:checked ~ .discovery .current-p06{display:block}
+#draw-p03:checked ~ .discovery .current-p06{display:none}
+#draw-p06:checked ~ #draw-p03:not(:checked){display:block}
+#draw-p06:checked ~ #draw-p03:not(:checked) ~ .discovery label[for="draw-p03"]{display:inline-flex}
+#draw-p03:checked ~ figure .flower-p03,#draw-p03:checked ~ .recovered .found-p03{display:block}
+#draw-p03:checked ~ .discovery .current-p03{display:block}
+#draw-p21:checked ~ .discovery .current-p03{display:none}
+#draw-p03:checked ~ #draw-p21:not(:checked){display:block}
+#draw-p03:checked ~ #draw-p21:not(:checked) ~ .discovery label[for="draw-p21"]{display:inline-flex}
+#draw-p21:checked ~ figure .flower-p21,#draw-p21:checked ~ .recovered .found-p21{display:block}
+#draw-p21:checked ~ .discovery .current-p21{display:block}
+#draw-p18:checked ~ .discovery .current-p21{display:none}
+#draw-p21:checked ~ #draw-p18:not(:checked){display:block}
+#draw-p21:checked ~ #draw-p18:not(:checked) ~ .discovery label[for="draw-p18"]{display:inline-flex}
+#draw-p18:checked ~ figure .flower-p18,#draw-p18:checked ~ .recovered .found-p18{display:block}
+#draw-p18:checked ~ .discovery .current-p18{display:block}
+#draw-p02:checked ~ .discovery .current-p18{display:none}
+#draw-p18:checked ~ #draw-p02:not(:checked){display:block}
+#draw-p18:checked ~ #draw-p02:not(:checked) ~ .discovery label[for="draw-p02"]{display:inline-flex}
+#draw-p02:checked ~ figure .flower-p02,#draw-p02:checked ~ .recovered .found-p02{display:block}
+#draw-p02:checked ~ .discovery .current-p02{display:block}
+#draw-p31:checked ~ .discovery .current-p02{display:none}
+#draw-p02:checked ~ #draw-p31:not(:checked){display:block}
+#draw-p02:checked ~ #draw-p31:not(:checked) ~ .discovery label[for="draw-p31"]{display:inline-flex}
+#draw-p31:checked ~ figure .flower-p31,#draw-p31:checked ~ .recovered .found-p31{display:block}
+#draw-p31:checked ~ .discovery .current-p31{display:block}
+#draw-p01:checked ~ .discovery .current-p31{display:none}
+#draw-p31:checked ~ #draw-p01:not(:checked){display:block}
+#draw-p31:checked ~ #draw-p01:not(:checked) ~ .discovery label[for="draw-p01"]{display:inline-flex}
+#draw-p01:checked ~ figure .flower-p01,#draw-p01:checked ~ .recovered .found-p01{display:block}
+#draw-p01:checked ~ .discovery .current-p01{display:block}
+#draw-p11:checked ~ .discovery .current-p01{display:none}
+#draw-p01:checked ~ #draw-p11:not(:checked){display:block}
+#draw-p01:checked ~ #draw-p11:not(:checked) ~ .discovery label[for="draw-p11"]{display:inline-flex}
+#draw-p11:checked ~ figure .flower-p11,#draw-p11:checked ~ .recovered .found-p11{display:block}
+#draw-p11:checked ~ .discovery .current-p11{display:block}
+#draw-p04:checked ~ .discovery .current-p11{display:none}
+#draw-p11:checked ~ #draw-p04:not(:checked){display:block}
+#draw-p11:checked ~ #draw-p04:not(:checked) ~ .discovery label[for="draw-p04"]{display:inline-flex}
+#draw-p04:checked ~ figure .flower-p04,#draw-p04:checked ~ .recovered .found-p04{display:block}
+#draw-p04:checked ~ .discovery .current-p04{display:block}
+#draw-p16:checked ~ .discovery .current-p04{display:none}
+#draw-p04:checked ~ #draw-p16:not(:checked){display:block}
+#draw-p04:checked ~ #draw-p16:not(:checked) ~ .discovery label[for="draw-p16"]{display:inline-flex}
+#draw-p16:checked ~ figure .flower-p16,#draw-p16:checked ~ .recovered .found-p16{display:block}
+#draw-p16:checked ~ .discovery .current-p16{display:block}
+#draw-p19:checked ~ .discovery .current-p16{display:none}
+#draw-p16:checked ~ #draw-p19:not(:checked){display:block}
+#draw-p16:checked ~ #draw-p19:not(:checked) ~ .discovery label[for="draw-p19"]{display:inline-flex}
+#draw-p19:checked ~ figure .flower-p19,#draw-p19:checked ~ .recovered .found-p19{display:block}
+#draw-p19:checked ~ .discovery .current-p19{display:block}
+#draw-p07:checked ~ .discovery .current-p19{display:none}
+#draw-p19:checked ~ #draw-p07:not(:checked){display:block}
+#draw-p19:checked ~ #draw-p07:not(:checked) ~ .discovery label[for="draw-p07"]{display:inline-flex}
+#draw-p07:checked ~ figure .flower-p07,#draw-p07:checked ~ .recovered .found-p07{display:block}
+#draw-p07:checked ~ .discovery .current-p07{display:block}
+#draw-p39:checked ~ .discovery .current-p07{display:none}
+#draw-p07:checked ~ #draw-p39:not(:checked){display:block}
+#draw-p07:checked ~ #draw-p39:not(:checked) ~ .discovery label[for="draw-p39"]{display:inline-flex}
+#draw-p39:checked ~ figure .flower-p39,#draw-p39:checked ~ .recovered .found-p39{display:block}
+#draw-p39:checked ~ .discovery .current-p39{display:block}
+#draw-p20:checked ~ .discovery .current-p39{display:none}
+#draw-p39:checked ~ #draw-p20:not(:checked){display:block}
+#draw-p39:checked ~ #draw-p20:not(:checked) ~ .discovery label[for="draw-p20"]{display:inline-flex}
+#draw-p20:checked ~ figure .flower-p20,#draw-p20:checked ~ .recovered .found-p20{display:block}
+#draw-p20:checked ~ .discovery .current-p20{display:block}
+#draw-p13:checked ~ .discovery .current-p20{display:none}
+#draw-p20:checked ~ #draw-p13:not(:checked){display:block}
+#draw-p20:checked ~ #draw-p13:not(:checked) ~ .discovery label[for="draw-p13"]{display:inline-flex}
+#draw-p13:checked ~ figure .flower-p13,#draw-p13:checked ~ .recovered .found-p13{display:block}
+#draw-p13:checked ~ .discovery .current-p13{display:block}
+#draw-p33:checked ~ .discovery .current-p13{display:none}
+#draw-p13:checked ~ #draw-p33:not(:checked){display:block}
+#draw-p13:checked ~ #draw-p33:not(:checked) ~ .discovery label[for="draw-p33"]{display:inline-flex}
+#draw-p33:checked ~ figure .flower-p33,#draw-p33:checked ~ .recovered .found-p33{display:block}
+#draw-p33:checked ~ .discovery .current-p33{display:block}
+#draw-p30:checked ~ .discovery .current-p33{display:none}
+#draw-p33:checked ~ #draw-p30:not(:checked){display:block}
+#draw-p33:checked ~ #draw-p30:not(:checked) ~ .discovery label[for="draw-p30"]{display:inline-flex}
+#draw-p30:checked ~ figure .flower-p30,#draw-p30:checked ~ .recovered .found-p30{display:block}
+#draw-p30:checked ~ .discovery .current-p30{display:block}
+#draw-p27:checked ~ .discovery .current-p30{display:none}
+#draw-p30:checked ~ #draw-p27:not(:checked){display:block}
+#draw-p30:checked ~ #draw-p27:not(:checked) ~ .discovery label[for="draw-p27"]{display:inline-flex}
+#draw-p27:checked ~ figure .flower-p27,#draw-p27:checked ~ .recovered .found-p27{display:block}
+#draw-p27:checked ~ .discovery .current-p27{display:block}
+#draw-p32:checked ~ .discovery .current-p27{display:none}
+#draw-p27:checked ~ #draw-p32:not(:checked){display:block}
+#draw-p27:checked ~ #draw-p32:not(:checked) ~ .discovery label[for="draw-p32"]{display:inline-flex}
+#draw-p32:checked ~ figure .flower-p32,#draw-p32:checked ~ .recovered .found-p32{display:block}
+#draw-p32:checked ~ .discovery .current-p32{display:block}
+#draw-p10:checked ~ .discovery .current-p32{display:none}
+#draw-p32:checked ~ #draw-p10:not(:checked){display:block}
+#draw-p32:checked ~ #draw-p10:not(:checked) ~ .discovery label[for="draw-p10"]{display:inline-flex}
+#draw-p10:checked ~ figure .flower-p10,#draw-p10:checked ~ .recovered .found-p10{display:block}
+#draw-p10:checked ~ .discovery .current-p10{display:block}
+#draw-p25:checked ~ .discovery .current-p10{display:none}
+#draw-p10:checked ~ #draw-p25:not(:checked){display:block}
+#draw-p10:checked ~ #draw-p25:not(:checked) ~ .discovery label[for="draw-p25"]{display:inline-flex}
+#draw-p25:checked ~ figure .flower-p25,#draw-p25:checked ~ .recovered .found-p25{display:block}
+#draw-p25:checked ~ .discovery .current-p25{display:block}
+#draw-p08:checked ~ .discovery .current-p25{display:none}
+#draw-p25:checked ~ #draw-p08:not(:checked){display:block}
+#draw-p25:checked ~ #draw-p08:not(:checked) ~ .discovery label[for="draw-p08"]{display:inline-flex}
+#draw-p08:checked ~ figure .flower-p08,#draw-p08:checked ~ .recovered .found-p08{display:block}
+#draw-p08:checked ~ .discovery .current-p08{display:block}
+#draw-p05:checked ~ .discovery .current-p08{display:none}
+#draw-p08:checked ~ #draw-p05:not(:checked){display:block}
+#draw-p08:checked ~ #draw-p05:not(:checked) ~ .discovery label[for="draw-p05"]{display:inline-flex}
+#draw-p05:checked ~ figure .flower-p05,#draw-p05:checked ~ .recovered .found-p05{display:block}
+#draw-p05:checked ~ .discovery .current-p05{display:block}
+#draw-p37:checked ~ .discovery .current-p05{display:none}
+#draw-p05:checked ~ #draw-p37:not(:checked){display:block}
+#draw-p05:checked ~ #draw-p37:not(:checked) ~ .discovery label[for="draw-p37"]{display:inline-flex}
+#draw-p37:checked ~ figure .flower-p37,#draw-p37:checked ~ .recovered .found-p37{display:block}
+#draw-p37:checked ~ .discovery .current-p37{display:block}
+#draw-p09:checked ~ .discovery .current-p37{display:none}
+#draw-p37:checked ~ #draw-p09:not(:checked){display:block}
+#draw-p37:checked ~ #draw-p09:not(:checked) ~ .discovery label[for="draw-p09"]{display:inline-flex}
+#draw-p09:checked ~ figure .flower-p09,#draw-p09:checked ~ .recovered .found-p09{display:block}
+#draw-p09:checked ~ .discovery .current-p09{display:block}
+#draw-p34:checked ~ .discovery .current-p09{display:none}
+#draw-p09:checked ~ #draw-p34:not(:checked){display:block}
+#draw-p09:checked ~ #draw-p34:not(:checked) ~ .discovery label[for="draw-p34"]{display:inline-flex}
+#draw-p34:checked ~ figure .flower-p34,#draw-p34:checked ~ .recovered .found-p34{display:block}
+#draw-p34:checked ~ .discovery .current-p34{display:block}
+#draw-p22:checked ~ .discovery .current-p34{display:none}
+#draw-p34:checked ~ #draw-p22:not(:checked){display:block}
+#draw-p34:checked ~ #draw-p22:not(:checked) ~ .discovery label[for="draw-p22"]{display:inline-flex}
+#draw-p22:checked ~ figure .flower-p22,#draw-p22:checked ~ .recovered .found-p22{display:block}
+#draw-p22:checked ~ .discovery .current-p22{display:block}
+#draw-p15:checked ~ .discovery .current-p22{display:none}
+#draw-p22:checked ~ #draw-p15:not(:checked){display:block}
+#draw-p22:checked ~ #draw-p15:not(:checked) ~ .discovery label[for="draw-p15"]{display:inline-flex}
+#draw-p15:checked ~ figure .flower-p15,#draw-p15:checked ~ .recovered .found-p15{display:block}
+#draw-p15:checked ~ .discovery .current-p15{display:block}
+#draw-p29:checked ~ .discovery .current-p15{display:none}
+#draw-p15:checked ~ #draw-p29:not(:checked){display:block}
+#draw-p15:checked ~ #draw-p29:not(:checked) ~ .discovery label[for="draw-p29"]{display:inline-flex}
+#draw-p29:checked ~ figure .flower-p29,#draw-p29:checked ~ .recovered .found-p29{display:block}
+#draw-p29:checked ~ .discovery .current-p29{display:block}
+#draw-p40:checked ~ .discovery .current-p29{display:none}
+#draw-p29:checked ~ #draw-p40:not(:checked){display:block}
+#draw-p29:checked ~ #draw-p40:not(:checked) ~ .discovery label[for="draw-p40"]{display:inline-flex}
+#draw-p40:checked ~ figure .flower-p40,#draw-p40:checked ~ .recovered .found-p40{display:block}
+#draw-p40:checked ~ .discovery .current-p40{display:block}
+#draw-p17:checked ~ .discovery .current-p40{display:none}
+#draw-p40:checked ~ #draw-p17:not(:checked){display:block}
+#draw-p40:checked ~ #draw-p17:not(:checked) ~ .discovery label[for="draw-p17"]{display:inline-flex}
+#draw-p17:checked ~ figure .flower-p17,#draw-p17:checked ~ .recovered .found-p17{display:block}
+#draw-p17:checked ~ .discovery .current-p17{display:block}
+#draw-p38:checked ~ .discovery .current-p17{display:none}
+#draw-p17:checked ~ #draw-p38:not(:checked){display:block}
+#draw-p17:checked ~ #draw-p38:not(:checked) ~ .discovery label[for="draw-p38"]{display:inline-flex}
+#draw-p38:checked ~ figure .flower-p38,#draw-p38:checked ~ .recovered .found-p38{display:block}
+#draw-p38:checked ~ .discovery .current-p38{display:block}
+#draw-p36:checked ~ .discovery .current-p38{display:none}
+#draw-p38:checked ~ #draw-p36:not(:checked){display:block}
+#draw-p38:checked ~ #draw-p36:not(:checked) ~ .discovery label[for="draw-p36"]{display:inline-flex}
+#draw-p36:checked ~ figure .flower-p36,#draw-p36:checked ~ .recovered .found-p36{display:block}
+#draw-p36:checked ~ .discovery .current-p36{display:block}
+#draw-p28:checked ~ .discovery .current-p36{display:none}
+#draw-p36:checked ~ #draw-p28:not(:checked){display:block}
+#draw-p36:checked ~ #draw-p28:not(:checked) ~ .discovery label[for="draw-p28"]{display:inline-flex}
+#draw-p28:checked ~ figure .flower-p28,#draw-p28:checked ~ .recovered .found-p28{display:block}
+#draw-p28:checked ~ .discovery .current-p28{display:block}
+#draw-p26:checked ~ .discovery .current-p28{display:none}
+#draw-p28:checked ~ #draw-p26:not(:checked){display:block}
+#draw-p28:checked ~ #draw-p26:not(:checked) ~ .discovery label[for="draw-p26"]{display:inline-flex}
+#draw-p26:checked ~ figure .flower-p26,#draw-p26:checked ~ .recovered .found-p26{display:block}
+#draw-p26:checked ~ .discovery .current-p26{display:block}
+#draw-p12:checked ~ .discovery .current-p26{display:none}
+#draw-p26:checked ~ #draw-p12:not(:checked){display:block}
+#draw-p26:checked ~ #draw-p12:not(:checked) ~ .discovery label[for="draw-p12"]{display:inline-flex}
+#draw-p12:checked ~ figure .flower-p12,#draw-p12:checked ~ .recovered .found-p12{display:block}
+#draw-p12:checked ~ .discovery .current-p12{display:block}
+#draw-p24:checked ~ .discovery .current-p12{display:none}
+#draw-p12:checked ~ #draw-p24:not(:checked){display:block}
+#draw-p12:checked ~ #draw-p24:not(:checked) ~ .discovery label[for="draw-p24"]{display:inline-flex}
+#draw-p24:checked ~ figure .flower-p24,#draw-p24:checked ~ .recovered .found-p24{display:block}
+#draw-p24:checked ~ .discovery .current-p24{display:block}
+#draw-p35:checked ~ .discovery .current-p24{display:none}
+#draw-p24:checked ~ #draw-p35:not(:checked){display:block}
+#draw-p24:checked ~ #draw-p35:not(:checked) ~ .discovery label[for="draw-p35"]{display:inline-flex}
+#draw-p35:checked ~ figure .flower-p35,#draw-p35:checked ~ .recovered .found-p35{display:block}
+#draw-p35:checked ~ .discovery .current-p35{display:block}
+#draw-p23:checked ~ .discovery .current-p35{display:none}
+#draw-p35:checked ~ #draw-p23:not(:checked){display:block}
+#draw-p35:checked ~ #draw-p23:not(:checked) ~ .discovery label[for="draw-p23"]{display:inline-flex}
+#draw-p23:checked ~ figure .flower-p23,#draw-p23:checked ~ .recovered .found-p23{display:block}
+#draw-p23:checked ~ .discovery .current-p23{display:block}
+#draw-p23:checked ~ .last-page{display:block}

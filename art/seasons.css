@@ -1,0 +1,61 @@
+.atlas {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:25px 0 32px}
+.folio-tile {display:flex;flex-direction:column;background:var(--sheet);color:var(--letter);padding:0 0 15px;border-bottom:2px solid var(--letter)}
+.folio-tile strong,.folio-tile small{padding:0 14px}
+.folio-tile small{margin:12px 0 3px}
+.folio-tile strong{font:normal clamp(19px,2.2vw,29px)/1.12 Georgia,serif;letter-spacing:-.04em}
+.landscape{display:block;width:100%;height:auto}
+.chapter{background:var(--sheet);color:var(--letter);padding:clamp(18px,4vw,52px);margin:40px auto;--ink:var(--letter);--muted:var(--letter);--red:var(--letter)}
+.chapter>.landscape{width:100%;max-height:320px;object-fit:cover;margin:14px 0 24px}
+.chapter h1,.chapter h2{margin:6px 0 28px}
+.reader-plate{height:clamp(90px,16vw,165px);object-fit:cover;object-position:center;margin:15px 0}
+.garden-door{display:inline-flex;align-items:center;gap:20px;padding:12px 20px;background:#374c50;color:#fff3e1;border-bottom:2px solid #bd929a}
+.garden-door:hover{color:white;background:#455c5d}
+.paper-reader{max-width:1100px}
+.paper-reader .chapter summary{color:var(--letter)}
+.paper-reader details:target>summary{outline:2px solid currentColor}
+.paper-garden{background:#e5e4db;padding:clamp(14px,5vw,54px);color:#302c28}
+.paper-garden figure{max-width:680px;margin:auto}
+.paper-switch,.paper-bloom,.draw-label,.discovery blockquote,.recovered details,.last-page{display:none}
+.draw-label{cursor:pointer}
+.discovery blockquote,.recovered blockquote{font:italic 23px/1.45 Georgia,serif;white-space:pre-line;margin:16px 0}
+.discovery cite{display:block;font:14px/2 Georgia,serif}
+.recovered{margin-top:16px}
+.last-page .verses{color:#302c28}
+@media(max-width:720px){.atlas{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.folio-tile .landscape{min-height:85px;object-fit:cover}.folio-tile strong,.folio-tile small{padding:0 8px}.paper-reader .chapter{margin-top:30px}}
+.paper-garden .recovered details:target::details-content,.chapter details:target::details-content{content-visibility:visible}
+.paper-garden .recovered details:target summary{border-bottom:1px solid currentColor}
+.atlas-cover{display:grid;grid-template-columns:minmax(240px,.78fr) minmax(0,1.22fr);gap:5%;align-items:center;margin:48px 0}
+.atlas-cover .atlas{grid-template-columns:repeat(2,minmax(0,1fr));margin:14px 0 20px}
+.atlas-cover h1{margin:18px 0;font-size:clamp(64px,7vw,106px);line-height:.97}
+.atlas-cover h1 em{color:var(--red);font-weight:normal}
+.atlas-cover .section-title{padding:12px 0}
+.atlas-cover h2{font-size:1.75rem}
+.paper-switch{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+.paper-switch:focus-visible ~ .discovery .draw-label{outline:2px solid #673e43;outline-offset:3px}
+@media(max-width:680px){.atlas-cover{display:block;margin:25px 0}.atlas-cover h1{font-size:clamp(42px,10vw,64px);line-height:1.08}.atlas-cover h1 br{display:none}.atlas-cover h1 br:after{content:" "}.atlas-cover .cover-type{margin-bottom:20px}}
+
+.primavera, body:is([data-season="primavera"], :has(.paper-page.primavera:target), :has(.paper-page.primavera :target), :has(.paper-default.primavera):not(:has(.paper-page:target,.paper-page :target))) { --sheet:#f5e2e4; --letter:#56353e; }
+:root[data-theme=dark] .primavera, :root[data-theme=dark] body:is([data-season="primavera"], :has(.paper-page.primavera:target), :has(.paper-page.primavera :target), :has(.paper-default.primavera):not(:has(.paper-page:target,.paper-page :target))) { --sheet:#301f28; --letter:#f0dce2; }
+
+.verano, body:is([data-season="verano"], :has(.paper-page.verano:target), :has(.paper-page.verano :target), :has(.paper-default.verano):not(:has(.paper-page:target,.paper-page :target))) { --sheet:#e7ebd8; --letter:#394d3c; }
+:root[data-theme=dark] .verano, :root[data-theme=dark] body:is([data-season="verano"], :has(.paper-page.verano:target), :has(.paper-page.verano :target), :has(.paper-default.verano):not(:has(.paper-page:target,.paper-page :target))) { --sheet:#222e24; --letter:#e3ebd6; }
+
+.otono, body:is([data-season="otono"], :has(.paper-page.otono:target), :has(.paper-page.otono :target), :has(.paper-default.otono):not(:has(.paper-page:target,.paper-page :target))) { --sheet:#efd8c7; --letter:#604032; }
+:root[data-theme=dark] .otono, :root[data-theme=dark] body:is([data-season="otono"], :has(.paper-page.otono:target), :has(.paper-page.otono :target), :has(.paper-default.otono):not(:has(.paper-page:target,.paper-page :target))) { --sheet:#352720; --letter:#f6dfce; }
+
+.invierno, body:is([data-season="invierno"], :has(.paper-page.invierno:target), :has(.paper-page.invierno :target), :has(.paper-default.invierno):not(:has(.paper-page:target,.paper-page :target))) { --sheet:#344450; --letter:#f2eadc; }
+:root[data-theme=dark] .invierno, :root[data-theme=dark] body:is([data-season="invierno"], :has(.paper-page.invierno:target), :has(.paper-page.invierno :target), :has(.paper-default.invierno):not(:has(.paper-page:target,.paper-page :target))) { --sheet:#202e39; --letter:#efe9dc; }
+
+.quinta, body:is([data-season="quinta"], :has(.paper-page.paper-garden:target), :has(.paper-page.paper-garden :target), :has(.paper-default.paper-garden):not(:has(.paper-page:target,.paper-page :target))) { --sheet:#e3e6df; --letter:#384a43; }
+:root[data-theme=dark] .quinta, :root[data-theme=dark] body:is([data-season="quinta"], :has(.paper-page.paper-garden:target), :has(.paper-page.paper-garden :target), :has(.paper-default.paper-garden):not(:has(.paper-page:target,.paper-page :target))) { --sheet:#25312f; --letter:#e3e9df; }
+
+body:is([data-season]:not([data-season=""]), :has(.paper-page:target,.paper-page :target,.paper-default)) {
+  --paper:var(--sheet); --ink:var(--letter);
+  --muted:color-mix(in srgb,var(--ink) 80%,var(--paper));
+  --line:color-mix(in srgb,var(--ink) 34%,var(--paper));
+  --red:var(--ink); --wash:color-mix(in srgb,var(--ink) 7%,var(--paper));
+  background-color:var(--paper); color:var(--ink);
+}
+.paper-garden { background:var(--paper); color:var(--ink); }
+.edition.invierno .chapter-spread,.edition.invierno .chapter-letter { background:var(--sheet); color:var(--letter); }
+:root[data-theme=dark] .moving-scene { filter:brightness(.72) saturate(.78); }
