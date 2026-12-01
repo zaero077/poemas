@@ -80,7 +80,7 @@ garden=('<section class="paper-page paper-garden" id="cerezo"><a href="#inicio" 
 secret_page=('<article class="paper-page paper-reading secret-reading primavera" id="leer/xxi"><a class="back" href="#cerezo">← Mi cerezo</a>'
              +'<p class="eyebrow">Poema número XXI</p><h1>'+escape(secret['title'])+'</h1><div class="verses">'+escape(secret['text'])+'</div></article>')
 cover=('<section class="paper-cover"><p class="eyebrow">Poemario de Camilo</p><h1>Todo lo que florece en invierno</h1><div class="atlas" id="indice">'
-       +''.join(tiles)+'</div><a class="garden-door" href="#cerezo">Pétalos al azar ↗</a></section>')
+       +''.join(tiles)+'</div><a class="garden-door" href="#cerezo"><small>La quinta estación</small><strong>Pétalos al azar <span aria-hidden="true">↗</span></strong></a></section>')
 index=root/'index.html'
 before,tail=index.read_text().split('<main id="contenido" tabindex="-1">')
 _,after=tail.split('</main>',1)
