@@ -1,0 +1,28 @@
+.botanical-plate { width:100%; height:auto; display:block; overflow:visible; color:var(--plate-ink,#695c51); }
+.plate-wood { color:var(--plate-wood,#655349); }
+.flower-focus { stroke:transparent; stroke-width:1.5; }
+.plate-flower { cursor:pointer; outline:none; }
+.plate-flower:focus-visible .flower-focus { stroke:currentColor; stroke-dasharray:2 2; }
+.plate-flower:hover use { filter:brightness(1.08); }
+.plate-flower .opening { animation:open-corolla .85s cubic-bezier(.2,.65,.29,1) backwards; }
+.plate-atmosphere { opacity:.57; pointer-events:none; }
+.plate-air { animation:plate-fall var(--duration,12s) ease-in-out var(--delay,0s) infinite; transform-box:fill-box; transform-origin:center; }
+.season-invierno .plate-air,.season-quinta .plate-air { opacity:.4; scale:.45; transform-box:fill-box; transform-origin:center; }
+.season-verano .plate-air { animation-name:leaf-waver; }
+.plate-complete .plate-air { animation-duration:7s; }
+.plate-earth { animation:earth-reveal 2.8s ease both; }
+@keyframes open-corolla { from {transform:scale(.16) rotate(-32deg); opacity:.35} to {transform:scale(1) rotate(0); opacity:1} }
+@keyframes plate-fall { 0%{transform:translate(-3px,-9px) rotate(-25deg);opacity:0} 23%,70%{opacity:.74} 100%{transform:translate(17px,20px) rotate(60deg);opacity:0} }
+@keyframes leaf-waver { 0%,100%{transform:translate(0) rotate(7deg)} 50%{transform:translate(4px,-2px) rotate(-16deg)} }
+@keyframes earth-reveal { 0%,40%{opacity:0} 100%{opacity:.7} }
+@media (prefers-color-scheme:dark) {
+  :root:not([data-theme="light"]) .botanical-plate { --plate-ink:#b7ada5; --plate-wood:#b6a491; --plate-grain:#524b43; }
+}
+[data-theme="dark"] .botanical-plate { --plate-ink:#b7ada5; --plate-wood:#b6a491; --plate-grain:#524b43; }
+@media (prefers-reduced-motion:reduce) {
+  .botanical-plate *, .plate-atmosphere { animation:none!important; }
+}
+.plate-complete .plate-air { scale:1; }
+@media (pointer:coarse) {
+  .plate-flower .flower-hit { r:23px; }
+}

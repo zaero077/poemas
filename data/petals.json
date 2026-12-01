@@ -1,0 +1,205 @@
+[
+  {
+    "id": "p01",
+    "poemId": "amor-15",
+    "text": "Capaz que un piano sea solamente eso:\nun árbol que encontró una forma más lenta\nde recordar el viento."
+  },
+  {
+    "id": "p02",
+    "poemId": "todavia",
+    "text": "Moriste una vez\ny todavía seguís muriendo."
+  },
+  {
+    "id": "p03",
+    "poemId": "amor-6",
+    "text": "Los cerezos desaparecen\nexactamente el día\nen que alcanzan\nsu forma más completa."
+  },
+  {
+    "id": "p04",
+    "poemId": "el-universo-nunca-invento-el-ahora",
+    "text": "Por eso la memoria\nes el único lugar\ndonde las despedidas llegan tarde."
+  },
+  {
+    "id": "p05",
+    "poemId": "la-primera-vez",
+    "text": "Quizás algunas esperanzas\nsean recuerdos que olvidaron de dónde vienen."
+  },
+  {
+    "id": "p06",
+    "poemId": "el-universo-nunca-invento-el-ahora",
+    "text": "Amar es pedirle prestados los ojos\na otra conciencia."
+  },
+  {
+    "id": "p07",
+    "poemId": "amor-4",
+    "text": "Quiero guardar\ntus inviernos\ncomo los árboles.\nNadie vuelve a verlos.\nLos convierten en madera."
+  },
+  {
+    "id": "p08",
+    "poemId": "los-relojes-nunca-aprendieron-el-idioma-del-tiempo",
+    "text": "Los árboles\nescriben tan despacio\nque nosotros\ninventamos la palabra\n“siglo” \npara no admitir\nque todavía\nno aprendimos\na leerlos."
+  },
+  {
+    "id": "p09",
+    "poemId": "la-primera-vez",
+    "text": "A veces siento que estoy inventando una primera vez\npara no tener que recordar una última."
+  },
+  {
+    "id": "p10",
+    "poemId": "el-universo-nunca-invento-el-ahora",
+    "text": "La conciencia fue el primer error hermoso del universo."
+  },
+  {
+    "id": "p11",
+    "poemId": "los-relojes-nunca-aprendieron-el-idioma-del-tiempo",
+    "text": "Hay árboles\nque florecen\ndespués de muertos.\nNo producen frutos.\nProducen preguntas."
+  },
+  {
+    "id": "p12",
+    "poemId": "la-primera-vez",
+    "text": "Hay vidas que terminan en un instante\ny otras que tardan años en enterarse."
+  },
+  {
+    "id": "p13",
+    "poemId": "los-relojes-nunca-aprendieron-el-idioma-del-tiempo",
+    "text": "Los relojes son traductores. Ese fue siempre su problema.\nLes entregaron el idioma inmenso del tiempo,\ny respondieron\ncon números."
+  },
+  {
+    "id": "p14",
+    "poemId": "amor-12",
+    "text": "Nunca entendí cómo una distancia\npodía tener mareas."
+  },
+  {
+    "id": "p15",
+    "poemId": "el-universo-nunca-invento-el-ahora",
+    "text": "Ningún árbol recuerda la semilla.\nLa lleva."
+  },
+  {
+    "id": "p16",
+    "poemId": "los-relojes-nunca-aprendieron-el-idioma-del-tiempo",
+    "text": "Los días\nno se van.\nSomos nosotros\nlos que dejamos de alcanzarlos."
+  },
+  {
+    "id": "p17",
+    "poemId": "amor-15",
+    "text": "Y quizá el silencio tampoco esté vacío.\nQuizá guarda cosas\nque todavía no sabemos perder."
+  },
+  {
+    "id": "p18",
+    "poemId": "los-relojes-nunca-aprendieron-el-idioma-del-tiempo",
+    "text": "Las bibliotecas\nno guardan libros.\nGuardan futuros."
+  },
+  {
+    "id": "p19",
+    "poemId": "no-me-arrepiento-de-nada",
+    "text": "Hay noches en que el amor no termina: se queda quieto,\ncomo un vaso con el fondo aún temblando\ndespués de que ya nadie recuerda quién lo tocó."
+  },
+  {
+    "id": "p20",
+    "poemId": "no-hay-escapatoria",
+    "text": "Porque lo que vos llamabas luz\na mí me dejó viendo sombras\nincluso con los ojos abiertos.",
+    "alsoIn": [
+      "amor-20"
+    ]
+  },
+  {
+    "id": "p21",
+    "poemId": "amor-15",
+    "text": "Capaz que las raíces recuerdan cosas\nque las hojas jamás llegaron a conocer."
+  },
+  {
+    "id": "p22",
+    "poemId": "amor-20",
+    "text": "Como si algunas ciudades\npudieran conservarse enteras\ny, aun así,\ndejar de ser habitables."
+  },
+  {
+    "id": "p23",
+    "poemId": "el-universo-nunca-invento-el-ahora",
+    "text": "Porque cada pregunta que hacemos\nes una parte del infinito\nintentando volver a casa."
+  },
+  {
+    "id": "p24",
+    "poemId": "los-relojes-nunca-aprendieron-el-idioma-del-tiempo",
+    "text": "Un bosque\ntarda cien años\nen fabricar un lector."
+  },
+  {
+    "id": "p25",
+    "poemId": "amor-2",
+    "text": "Eres la única certeza\nque me enseña a dudar."
+  },
+  {
+    "id": "p26",
+    "poemId": "amor-3",
+    "text": "Y el mar,\nuna gota\n que todavía no termina\n de aprenderse."
+  },
+  {
+    "id": "p27",
+    "poemId": "los-relojes-nunca-aprendieron-el-idioma-del-tiempo",
+    "text": "Porque hay silencios que separan galaxias,\ny miradas\nque cruzan océanos\nsin mover un solo párpado."
+  },
+  {
+    "id": "p28",
+    "poemId": "no-te-hagas-esto",
+    "text": "Como si el desastre\nfuera el único idioma\nque realmente entendías."
+  },
+  {
+    "id": "p29",
+    "poemId": "el-universo-nunca-invento-el-ahora",
+    "text": "Dos personas nunca comparten el mismo infinito.\nPero durante un instante,\nsus ventanas apuntan al mismo cielo.\nY eso alcanza."
+  },
+  {
+    "id": "p30",
+    "poemId": "amor-18",
+    "text": "Yo podía decir exactamente\ncuánto había durado una vida.\nNunca cuánto había cabido dentro de ella."
+  },
+  {
+    "id": "p31",
+    "poemId": "amor-17",
+    "text": "Hay una pausa\nque te pertenece.\nLa reconozco\nantes de escucharla."
+  },
+  {
+    "id": "p32",
+    "poemId": "te-amo-extranamente",
+    "text": "No estoy llegando tarde.\nLlego en este instante\nen que todo todavía puede llamarse futuro\ny vos ya estás adentro de esa palabra\nsin pedir permiso."
+  },
+  {
+    "id": "p33",
+    "poemId": "perdon-tardio",
+    "text": "A veces siento orgullo\nno como fuerza,\nsino como una piedra\nmal puesta en la boca. No me impide quererte,\nme impide decirlo a tiempo."
+  },
+  {
+    "id": "p34",
+    "poemId": "no-se-si-te-amo",
+    "text": "Mi amor por vos\nno es limpio ni seguro,\nes una habitación con la luz prendida\ny las cortinas cerradas."
+  },
+  {
+    "id": "p35",
+    "poemId": "entre-no-quererte-y-pensarte",
+    "text": "Tengo la boca llena de cosas\nque no dije,\ny las manos vacías\nde lo que pensé que iba a quedar."
+  },
+  {
+    "id": "p36",
+    "poemId": "lo-que-el-tiempo-no-llevo",
+    "text": "Y yo vi tu corazón\nbrillando sobre el mic en una mano,\ncomo una estrella cansada de cantar."
+  },
+  {
+    "id": "p37",
+    "poemId": "cable-a-tierra",
+    "text": "Hay un instante en que la noche afloja.\nUn segundo apenas.\nComo si la oscuridad respirara\ny dejara pasar una línea de luz\npor debajo de la puerta."
+  },
+  {
+    "id": "p38",
+    "poemId": "hay-dias",
+    "text": "A veces te amo\ncon la simple gravedad de las cosas que caen,\ninevitable, silencioso."
+  },
+  {
+    "id": "p39",
+    "poemId": "no-te-borres-en-mi",
+    "text": "Prefiero que duela limpio."
+  },
+  {
+    "id": "p40",
+    "poemId": "amor-7",
+    "text": "Una vez,\nmientras dormías,\ndijiste mi nombre.\nLo dijiste como si\nyo estuviera lejos.\nEstaba a menos de un metro."
+  }
+]
