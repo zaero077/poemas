@@ -21,7 +21,7 @@ const short=petals.filter(p=>p.text.length<130);
 opening=short[Math.floor(Math.random()*short.length)]||petals[0];
 const seasonEntries=Object.entries(seasons);
 function plate(s){return scene(s,true)}
-function index(){return `<section id="estaciones"><div class="section-title"><h2>Las cuatro estaciones</h2></div><div class="atlas">${seasonEntries.map(([s,[name,title]])=>go('estacion/'+s,plate(s)+'<small>'+name+'</small><strong>'+title+'</strong>','folio-tile '+s)).join('')}</div>${go('cerezo','La quinta estación · Pétalos al azar ↗','garden-door')}</section>`}
+function index(){return `<section id="estaciones"><div class="section-title"><h2>Las cuatro estaciones</h2></div><div class="atlas">${seasonEntries.map(([s,[name,title]])=>go('estacion/'+s,plate(s)+'<small>'+name+'</small><strong>'+title+'</strong>','folio-tile '+s)).join('')}</div>${go('cerezo','<small>La quinta estación</small><strong>Pétalos al azar <span aria-hidden="true">↗</span></strong>','garden-door')}</section>`}
 function home(){return `<div class="atlas-cover"><div class="cover-type"><p class="eyebrow accent"><span class="rule"></span> Poemario de Camilo</p><h1>Todo lo que <br><em>florece</em> <br>en invierno</h1></div>${index()}</div><aside class="home-quote"><blockquote>${esc(opening.text)}</blockquote>${go('leer/'+opening.poemId,esc(byId(opening.poemId).title)+' ↗')}</aside>`}
 function collection(s){
  const [name,title]=seasons[s];
